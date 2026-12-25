@@ -85,3 +85,4 @@ Videos are numbered in the order they were added. A number never changes.
 | 037 | [Sabse darpok ladki](General%20Shorts/037-sabse-darpok-ladki.mp4) | 25 Dec 2026 |
 | 038 | [Bhai ko chhua nahin](General%20Shorts/038-bhai-ko-chhua-nahin.mp4) | 25 Dec 2026 |
 | 039 | [Khaali seedhiyan](General%20Shorts/039-khaali-seedhiyan.mp4) | 25 Dec 2026 |
+| 040 | [Meethi aawaaz](General%20Shorts/040-meethi-aawaaz.mp4) | 25 Dec 2026 |
