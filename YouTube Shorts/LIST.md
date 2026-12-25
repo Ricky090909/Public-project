@@ -62,6 +62,7 @@ Videos are numbered in the order they were added. A number never changes.
 | 054 | [Band ho chuki train](Share%20Market%20Shorts/054-band-ho-chuki-train.mp4) | 26 Dec 2026 |
 | 055 | [Bhavishya waala tota](Share%20Market%20Shorts/055-bhavishya-waala-tota.mp4) | 26 Dec 2026 |
 | 056 | [Doodh aur app](Share%20Market%20Shorts/056-doodh-aur-app.mp4) | 26 Dec 2026 |
+| 057 | [Ravivaar ka munafa](Share%20Market%20Shorts/057-ravivaar-ka-munafa.mp4) | 26 Dec 2026 |
 
 ## General Shorts
 
