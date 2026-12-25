@@ -131,3 +131,4 @@ Videos are numbered in the order they were added. A number never changes.
 | 063 | [Aaj ka patthar](General%20Shorts/063-aaj-ka-patthar.mp4) | 26 Dec 2026 |
 | 064 | [Jise doodh pasand nahin](General%20Shorts/064-jise-doodh-pasand-nahin.mp4) | 26 Dec 2026 |
 | 065 | [Nauvaan number](General%20Shorts/065-nauvaan-number.mp4) | 26 Dec 2026 |
+| 066 | [Cycle wala powder](General%20Shorts/066-cycle-wala-powder.mp4) | 26 Dec 2026 |
