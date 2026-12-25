@@ -77,3 +77,4 @@ Videos are numbered in the order they were added. A number never changes.
 | 032 | [Ojha ka beta](General%20Shorts/032-ojha-ka-beta.mp4) | 25 Dec 2026 |
 | 033 | [Helmet jo becha nahin](General%20Shorts/033-helmet-jo-becha-nahin.mp4) | 25 Dec 2026 |
 | 034 | [Andhere ki dadi](General%20Shorts/034-andhere-ki-dadi.mp4) | 25 Dec 2026 |
+| 035 | [Do minute bachaaye](General%20Shorts/035-do-minute-bachaaye.mp4) | 25 Dec 2026 |
