@@ -41,6 +41,7 @@ Videos are numbered in the order they were added. A number never changes.
 | 033 | [Diwali ka tohfa](Share%20Market%20Shorts/033-diwali-ka-tohfa.mp4) | 25 Dec 2026 |
 | 034 | [Deewar nahin khaai](Share%20Market%20Shorts/034-deewar-nahin-khaai.mp4) | 25 Dec 2026 |
 | 035 | [Badle ka sauda](Share%20Market%20Shorts/035-badle-ka-sauda.mp4) | 25 Dec 2026 |
+| 036 | [Girvi taaj](Share%20Market%20Shorts/036-girvi-taaj.mp4) | 25 Dec 2026 |
 
 ## General Shorts
 
