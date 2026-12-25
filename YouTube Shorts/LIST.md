@@ -37,6 +37,7 @@ Videos are numbered in the order they were added. A number never changes.
 | 029 | [Khaali khaana nominee](Share%20Market%20Shorts/029-khaali-khaana-nominee.mp4) | 25 Dec 2026 |
 | 030 | [Shaadi mein batti gul](Share%20Market%20Shorts/030-shaadi-mein-batti-gul.mp4) | 25 Dec 2026 |
 | 031 | [Udhaar ki cycle](Share%20Market%20Shorts/031-udhaar-ki-cycle.mp4) | 25 Dec 2026 |
+| 032 | [Khaali galla](Share%20Market%20Shorts/032-khaali-galla.mp4) | 25 Dec 2026 |
 
 ## General Shorts
 
