@@ -19,6 +19,7 @@ Videos are numbered in the order they were added. A number never changes.
 | 011 | [Do dukaan ki shaadi](Share%20Market%20Shorts/011-do-dukaan-ki-shaadi.mp4) | 25 Dec 2026 |
 | 012 | [Baraf aur option](Share%20Market%20Shorts/012-baraf-aur-option.mp4) | 25 Dec 2026 |
 | 013 | [Tulip ka phool](Share%20Market%20Shorts/013-tulip-ka-phool.mp4) | 25 Dec 2026 |
+| 014 | [Naukrani aur dhandha](Share%20Market%20Shorts/014-naukrani-aur-dhandha.mp4) | 25 Dec 2026 |
 
 ## General Shorts
 
