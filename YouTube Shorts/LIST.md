@@ -134,3 +134,4 @@ Videos are numbered in the order they were added. A number never changes.
 | 064 | [Jise doodh pasand nahin](General%20Shorts/064-jise-doodh-pasand-nahin.mp4) | 26 Dec 2026 |
 | 065 | [Nauvaan number](General%20Shorts/065-nauvaan-number.mp4) | 26 Dec 2026 |
 | 066 | [Cycle wala powder](General%20Shorts/066-cycle-wala-powder.mp4) | 26 Dec 2026 |
+| 067 | [Chauthi baar](General%20Shorts/067-chauthi-baar.mp4) | 26 Dec 2026 |
