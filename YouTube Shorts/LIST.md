@@ -120,3 +120,4 @@ Videos are numbered in the order they were added. A number never changes.
 | 057 | [Galat rampur](General%20Shorts/057-galat-rampur.mp4) | 26 Dec 2026 |
 | 058 | [Jo jal nahin sakta](General%20Shorts/058-jo-jal-nahin-sakta.mp4) | 26 Dec 2026 |
 | 059 | [Zang ne bachaya](General%20Shorts/059-zang-ne-bachaya.mp4) | 26 Dec 2026 |
+| 060 | [Ek mutthi namak](General%20Shorts/060-ek-mutthi-namak.mp4) | 26 Dec 2026 |
