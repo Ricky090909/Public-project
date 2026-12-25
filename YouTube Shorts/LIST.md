@@ -54,6 +54,7 @@ Videos are numbered in the order they were added. A number never changes.
 | 046 | [Muft mela](Share%20Market%20Shorts/046-muft-mela.mp4) | 26 Dec 2026 |
 | 047 | [Kabaddi team aur nifty](Share%20Market%20Shorts/047-kabaddi-team-aur-nifty.mp4) | 26 Dec 2026 |
 | 048 | [Bachcha ghoda](Share%20Market%20Shorts/048-bachcha-ghoda.mp4) | 26 Dec 2026 |
+| 049 | [Do daamon ke beech](Share%20Market%20Shorts/049-do-daamon-ke-beech.mp4) | 26 Dec 2026 |
 
 ## General Shorts
 
