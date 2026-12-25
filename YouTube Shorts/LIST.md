@@ -64,6 +64,7 @@ Videos are numbered in the order they were added. A number never changes.
 | 056 | [Doodh aur app](Share%20Market%20Shorts/056-doodh-aur-app.mp4) | 26 Dec 2026 |
 | 057 | [Ravivaar ka munafa](Share%20Market%20Shorts/057-ravivaar-ka-munafa.mp4) | 26 Dec 2026 |
 | 058 | [Paise ki chuppi](Share%20Market%20Shorts/058-paise-ki-chuppi.mp4) | 26 Dec 2026 |
+| 059 | [Shikayat ki bhoolbhulaiya](Share%20Market%20Shorts/059-shikayat-ki-bhoolbhulaiya.mp4) | 26 Dec 2026 |
 
 ## General Shorts
 
