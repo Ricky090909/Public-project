@@ -15,6 +15,7 @@ Videos are numbered in the order they were added. A number never changes.
 | 007 | [Upper circuit ka darwaza](Share%20Market%20Shorts/007-upper-circuit-ka-darwaza.mp4) | 25 Dec 2026 |
 | 008 | [Demat ka password](Share%20Market%20Shorts/008-demat-ka-password.mp4) | 25 Dec 2026 |
 | 009 | [Jeb kat gayi](Share%20Market%20Shorts/009-jeb-kat-gayi.mp4) | 25 Dec 2026 |
+| 010 | [Shatranj aur chawal](Share%20Market%20Shorts/010-shatranj-aur-chawal.mp4) | 25 Dec 2026 |
 
 ## General Shorts
 
