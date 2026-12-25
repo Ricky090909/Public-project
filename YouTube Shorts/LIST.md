@@ -138,3 +138,4 @@ Videos are numbered in the order they were added. A number never changes.
 | 066 | [Cycle wala powder](General%20Shorts/066-cycle-wala-powder.mp4) | 26 Dec 2026 |
 | 067 | [Chauthi baar](General%20Shorts/067-chauthi-baar.mp4) | 26 Dec 2026 |
 | 068 | [Jhole ki doosri saree](General%20Shorts/068-jhole-ki-doosri-saree.mp4) | 26 Dec 2026 |
+| 069 | [Teesri chitthi](General%20Shorts/069-teesri-chitthi.mp4) | 26 Dec 2026 |
