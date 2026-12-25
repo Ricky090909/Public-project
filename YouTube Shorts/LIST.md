@@ -66,6 +66,7 @@ Videos are numbered in the order they were added. A number never changes.
 | 058 | [Paise ki chuppi](Share%20Market%20Shorts/058-paise-ki-chuppi.mp4) | 26 Dec 2026 |
 | 059 | [Shikayat ki bhoolbhulaiya](Share%20Market%20Shorts/059-shikayat-ki-bhoolbhulaiya.mp4) | 26 Dec 2026 |
 | 060 | [Phupha ka udhaar](Share%20Market%20Shorts/060-phupha-ka-udhaar.mp4) | 26 Dec 2026 |
+| 061 | [Muft ka kamra](Share%20Market%20Shorts/061-muft-ka-kamra.mp4) | 26 Dec 2026 |
 
 ## General Shorts
 
