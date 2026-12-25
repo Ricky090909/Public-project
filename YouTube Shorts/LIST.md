@@ -17,3 +17,4 @@ Videos are numbered in the order they were added. A number never changes.
 | 003 | [Rone wali bahu](General%20Shorts/003-rone-wali-bahu.mp4) | 25 Dec 2026 |
 | 004 | [Ek rupaye ka kamaal](General%20Shorts/004-ek-rupaye-ka-kamaal.mp4) | 25 Dec 2026 |
 | 005 | [Maa ki chitthi](General%20Shorts/005-maa-ki-chitthi.mp4) | 25 Dec 2026 |
+| 006 | [Ped ke neeche mat jana](General%20Shorts/006-ped-ke-neeche-mat-jana.mp4) | 25 Dec 2026 |
