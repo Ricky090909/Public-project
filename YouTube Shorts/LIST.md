@@ -68,6 +68,7 @@ Videos are numbered in the order they were added. A number never changes.
 | 060 | [Phupha ka udhaar](Share%20Market%20Shorts/060-phupha-ka-udhaar.mp4) | 26 Dec 2026 |
 | 061 | [Muft ka kamra](Share%20Market%20Shorts/061-muft-ka-kamra.mp4) | 26 Dec 2026 |
 | 062 | [Charpai ka bharosa](Share%20Market%20Shorts/062-charpai-ka-bharosa.mp4) | 26 Dec 2026 |
+| 063 | [Tandoor mein chitthi](Share%20Market%20Shorts/063-tandoor-mein-chitthi.mp4) | 26 Dec 2026 |
 
 ## General Shorts
 
