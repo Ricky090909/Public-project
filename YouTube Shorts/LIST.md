@@ -144,3 +144,4 @@ Videos are numbered in the order they were added. A number never changes.
 | 069 | [Teesri chitthi](General%20Shorts/069-teesri-chitthi.mp4) | 26 Dec 2026 |
 | 070 | [Doosri pasand nahin](General%20Shorts/070-doosri-pasand-nahin.mp4) | 26 Dec 2026 |
 | 071 | [Choron ne paani diya](General%20Shorts/071-choron-ne-paani-diya.mp4) | 26 Dec 2026 |
+| 072 | [Dadi ki adhoori kahani](General%20Shorts/072-dadi-ki-adhoori-kahani.mp4) | 26 Dec 2026 |
