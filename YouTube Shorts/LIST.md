@@ -30,6 +30,7 @@ Videos are numbered in the order they were added. A number never changes.
 | 022 | [Index ki thali](Share%20Market%20Shorts/022-index-ki-thali.mp4) | 25 Dec 2026 |
 | 023 | [Chhakka ya ek run](Share%20Market%20Shorts/023-chhakka-ya-ek-run.mp4) | 25 Dec 2026 |
 | 024 | [Chhooti hui train](Share%20Market%20Shorts/024-chhooti-hui-train.mp4) | 25 Dec 2026 |
+| 025 | [Bhed chaal](Share%20Market%20Shorts/025-bhed-chaal.mp4) | 25 Dec 2026 |
 
 ## General Shorts
 
