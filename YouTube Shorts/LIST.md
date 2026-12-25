@@ -47,6 +47,7 @@ Videos are numbered in the order they were added. A number never changes.
 | 039 | [Chheh ungliyon waala seth](Share%20Market%20Shorts/039-chheh-ungliyon-waala-seth.mp4) | 26 Dec 2026 |
 | 040 | [Pachaas paise ka share](Share%20Market%20Shorts/040-pachaas-paise-ka-share.mp4) | 26 Dec 2026 |
 | 041 | [Machine jo bolti nahin](Share%20Market%20Shorts/041-machine-jo-bolti-nahin.mp4) | 26 Dec 2026 |
+| 042 | [Bazaar ka thermometer](Share%20Market%20Shorts/042-bazaar-ka-thermometer.mp4) | 26 Dec 2026 |
 
 ## General Shorts
 
