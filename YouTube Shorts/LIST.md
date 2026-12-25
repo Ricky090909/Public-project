@@ -51,6 +51,7 @@ Videos are numbered in the order they were added. A number never changes.
 | 043 | [Bazaar ka umpire](Share%20Market%20Shorts/043-bazaar-ka-umpire.mp4) | 26 Dec 2026 |
 | 044 | [Nimbu paani ka ipo](Share%20Market%20Shorts/044-nimbu-paani-ka-ipo.mp4) | 26 Dec 2026 |
 | 045 | [Aam ka pedh dividend](Share%20Market%20Shorts/045-aam-ka-pedh-dividend.mp4) | 26 Dec 2026 |
+| 046 | [Muft mela](Share%20Market%20Shorts/046-muft-mela.mp4) | 26 Dec 2026 |
 
 ## General Shorts
 
