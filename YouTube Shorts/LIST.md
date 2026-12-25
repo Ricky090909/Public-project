@@ -27,6 +27,7 @@ Videos are numbered in the order they were added. A number never changes.
 | 019 | [Gumshuda share](Share%20Market%20Shorts/019-gumshuda-share.mp4) | 25 Dec 2026 |
 | 020 | [Saadi ki shaadi](Share%20Market%20Shorts/020-saadi-ki-shaadi.mp4) | 25 Dec 2026 |
 | 021 | [Deewar mein chhupe paise](Share%20Market%20Shorts/021-deewar-mein-chhupe-paise.mp4) | 25 Dec 2026 |
+| 022 | [Index ki thali](Share%20Market%20Shorts/022-index-ki-thali.mp4) | 25 Dec 2026 |
 
 ## General Shorts
 
