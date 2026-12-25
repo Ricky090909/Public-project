@@ -140,3 +140,4 @@ Videos are numbered in the order they were added. A number never changes.
 | 067 | [Chauthi baar](General%20Shorts/067-chauthi-baar.mp4) | 26 Dec 2026 |
 | 068 | [Jhole ki doosri saree](General%20Shorts/068-jhole-ki-doosri-saree.mp4) | 26 Dec 2026 |
 | 069 | [Teesri chitthi](General%20Shorts/069-teesri-chitthi.mp4) | 26 Dec 2026 |
+| 070 | [Doosri pasand nahin](General%20Shorts/070-doosri-pasand-nahin.mp4) | 26 Dec 2026 |
