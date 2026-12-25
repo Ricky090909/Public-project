@@ -1,0 +1,14 @@
+# YouTube Shorts list
+
+Videos are numbered in the order they were added. A number never changes.
+
+## Share Market Shorts
+
+| No. | Video | Date added |
+| --- | --- | --- |
+| 001 | [Kuein mein phone](Share%20Market%20Shorts/001-kuein-mein-phone.mp4) | 25 Dec 2026 |
+
+## General Shorts
+
+| No. | Video | Date added |
+| --- | --- | --- |
