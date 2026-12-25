@@ -57,6 +57,7 @@ Videos are numbered in the order they were added. A number never changes.
 | 049 | [Do daamon ke beech](Share%20Market%20Shorts/049-do-daamon-ke-beech.mp4) | 26 Dec 2026 |
 | 050 | [Subah nau baje](Share%20Market%20Shorts/050-subah-nau-baje.mp4) | 26 Dec 2026 |
 | 051 | [Roti ke tukde](Share%20Market%20Shorts/051-roti-ke-tukde.mp4) | 26 Dec 2026 |
+| 052 | [Udhaar ka chhaata](Share%20Market%20Shorts/052-udhaar-ka-chhaata.mp4) | 26 Dec 2026 |
 
 ## General Shorts
 
