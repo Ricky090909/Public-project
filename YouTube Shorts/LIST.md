@@ -39,6 +39,7 @@ Videos are numbered in the order they were added. A number never changes.
 | 031 | [Udhaar ki cycle](Share%20Market%20Shorts/031-udhaar-ki-cycle.mp4) | 25 Dec 2026 |
 | 032 | [Khaali galla](Share%20Market%20Shorts/032-khaali-galla.mp4) | 25 Dec 2026 |
 | 033 | [Diwali ka tohfa](Share%20Market%20Shorts/033-diwali-ka-tohfa.mp4) | 25 Dec 2026 |
+| 034 | [Deewar nahin khaai](Share%20Market%20Shorts/034-deewar-nahin-khaai.mp4) | 25 Dec 2026 |
 
 ## General Shorts
 
