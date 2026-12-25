@@ -12,6 +12,7 @@ Videos are numbered in the order they were added. A number never changes.
 | 004 | [Kuaan mat khodo](Share%20Market%20Shorts/004-kuaan-mat-khodo.mp4) | 25 Dec 2026 |
 | 005 | [Bargad ka ped](Share%20Market%20Shorts/005-bargad-ka-ped.mp4) | 25 Dec 2026 |
 | 006 | [50 percent ka jaal](Share%20Market%20Shorts/006-50-percent-ka-jaal.mp4) | 25 Dec 2026 |
+| 007 | [Upper circuit ka darwaza](Share%20Market%20Shorts/007-upper-circuit-ka-darwaza.mp4) | 25 Dec 2026 |
 
 ## General Shorts
 
