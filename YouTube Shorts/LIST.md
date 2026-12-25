@@ -45,6 +45,7 @@ Videos are numbered in the order they were added. A number never changes.
 | 037 | [Bhookha nawab](Share%20Market%20Shorts/037-bhookha-nawab.mp4) | 26 Dec 2026 |
 | 038 | [Toofan aur raghu](Share%20Market%20Shorts/038-toofan-aur-raghu.mp4) | 26 Dec 2026 |
 | 039 | [Chheh ungliyon waala seth](Share%20Market%20Shorts/039-chheh-ungliyon-waala-seth.mp4) | 26 Dec 2026 |
+| 040 | [Pachaas paise ka share](Share%20Market%20Shorts/040-pachaas-paise-ka-share.mp4) | 26 Dec 2026 |
 
 ## General Shorts
 
