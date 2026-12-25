@@ -35,6 +35,7 @@ Videos are numbered in the order they were added. A number never changes.
 | 027 | [Chai dukaan ka hisaab](Share%20Market%20Shorts/027-chai-dukaan-ka-hisaab.mp4) | 25 Dec 2026 |
 | 028 | [Munafe ka note](Share%20Market%20Shorts/028-munafe-ka-note.mp4) | 25 Dec 2026 |
 | 029 | [Khaali khaana nominee](Share%20Market%20Shorts/029-khaali-khaana-nominee.mp4) | 25 Dec 2026 |
+| 030 | [Shaadi mein batti gul](Share%20Market%20Shorts/030-shaadi-mein-batti-gul.mp4) | 25 Dec 2026 |
 
 ## General Shorts
 
