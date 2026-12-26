@@ -86,6 +86,7 @@ Videos are numbered in the order they were added. A number never changes.
 | 078 | [Salana report inspector](Share%20Market%20Shorts/078-salana-report-inspector.mp4) | 26 Dec 2026 |
 | 079 | [Haathi aur pul](Share%20Market%20Shorts/079-haathi-aur-pul.mp4) | 26 Dec 2026 |
 | 080 | [Pehli tankhwah](Share%20Market%20Shorts/080-pehli-tankhwah.mp4) | 26 Dec 2026 |
+| 081 | [Khilaune waali company](Share%20Market%20Shorts/081-khilaune-waali-company.mp4) | 26 Dec 2026 |
 
 ## General Shorts
 
