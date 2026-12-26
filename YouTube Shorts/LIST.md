@@ -83,6 +83,7 @@ Videos are numbered in the order they were added. A number never changes.
 | 075 | [Demat quiz](Share%20Market%20Shorts/075-demat-quiz.mp4) | 26 Dec 2026 |
 | 076 | [Share ka rishta](Share%20Market%20Shorts/076-share-ka-rishta.mp4) | 26 Dec 2026 |
 | 077 | [Broker ka taala](Share%20Market%20Shorts/077-broker-ka-taala.mp4) | 26 Dec 2026 |
+| 078 | [Salana report inspector](Share%20Market%20Shorts/078-salana-report-inspector.mp4) | 26 Dec 2026 |
 
 ## General Shorts
 
