@@ -104,6 +104,7 @@ Videos are numbered in the order they were added. A number never changes.
 | 096 | [Kamla ki shikayat](Share%20Market%20Shorts/096-kamla-ki-shikayat.mp4) | 26 Dec 2026 |
 | 097 | [Dand baithak](Share%20Market%20Shorts/097-dand-baithak.mp4) | 26 Dec 2026 |
 | 098 | [Balance sheet jasoos](Share%20Market%20Shorts/098-balance-sheet-jasoos.mp4) | 26 Dec 2026 |
+| 099 | [Mehngaai ka chooha](Share%20Market%20Shorts/099-mehngaai-ka-chooha.mp4) | 26 Dec 2026 |
 
 ## General Shorts
 
