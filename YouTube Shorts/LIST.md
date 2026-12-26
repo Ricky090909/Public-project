@@ -214,3 +214,4 @@ Videos are numbered in the order they were added. A number never changes.
 | 103 | [Nal ne bachaaya](General%20Shorts/103-nal-ne-bachaaya.mp4) | 26 Dec 2026 |
 | 104 | [Bol sakte ho](General%20Shorts/104-bol-sakte-ho.mp4) | 26 Dec 2026 |
 | 105 | [Phans jaoge bhai](General%20Shorts/105-phans-jaoge-bhai.mp4) | 26 Dec 2026 |
+| 106 | [Do shabd zero fir](General%20Shorts/106-do-shabd-zero-fir.mp4) | 26 Dec 2026 |
