@@ -103,6 +103,7 @@ Videos are numbered in the order they were added. A number never changes.
 | 095 | [Daant ka doctor](Share%20Market%20Shorts/095-daant-ka-doctor.mp4) | 26 Dec 2026 |
 | 096 | [Kamla ki shikayat](Share%20Market%20Shorts/096-kamla-ki-shikayat.mp4) | 26 Dec 2026 |
 | 097 | [Dand baithak](Share%20Market%20Shorts/097-dand-baithak.mp4) | 26 Dec 2026 |
+| 098 | [Balance sheet jasoos](Share%20Market%20Shorts/098-balance-sheet-jasoos.mp4) | 26 Dec 2026 |
 
 ## General Shorts
 
