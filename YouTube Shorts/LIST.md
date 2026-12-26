@@ -106,6 +106,7 @@ Videos are numbered in the order they were added. A number never changes.
 | 098 | [Balance sheet jasoos](Share%20Market%20Shorts/098-balance-sheet-jasoos.mp4) | 26 Dec 2026 |
 | 099 | [Mehngaai ka chooha](Share%20Market%20Shorts/099-mehngaai-ka-chooha.mp4) | 26 Dec 2026 |
 | 100 | [Gaay ka girta daam](Share%20Market%20Shorts/100-gaay-ka-girta-daam.mp4) | 26 Dec 2026 |
+| 101 | [Achaar se ipo tak](Share%20Market%20Shorts/101-achaar-se-ipo-tak.mp4) | 26 Dec 2026 |
 
 ## General Shorts
 
