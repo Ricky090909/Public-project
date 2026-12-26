@@ -97,6 +97,7 @@ Videos are numbered in the order they were added. A number never changes.
 | 089 | [Maali ka dhairya](Share%20Market%20Shorts/089-maali-ka-dhairya.mp4) | 26 Dec 2026 |
 | 090 | [Naai ki khabar](Share%20Market%20Shorts/090-naai-ki-khabar.mp4) | 26 Dec 2026 |
 | 091 | [Naani ne thug ko thaga](Share%20Market%20Shorts/091-naani-ne-thug-ko-thaga.mp4) | 26 Dec 2026 |
+| 092 | [Anjaan ko chaabi](Share%20Market%20Shorts/092-anjaan-ko-chaabi.mp4) | 26 Dec 2026 |
 
 ## General Shorts
 
