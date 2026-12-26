@@ -100,6 +100,7 @@ Videos are numbered in the order they were added. A number never changes.
 | 092 | [Anjaan ko chaabi](Share%20Market%20Shorts/092-anjaan-ko-chaabi.mp4) | 26 Dec 2026 |
 | 093 | [Tairaak ka guru](Share%20Market%20Shorts/093-tairaak-ka-guru.mp4) | 26 Dec 2026 |
 | 094 | [Laal dibba](Share%20Market%20Shorts/094-laal-dibba.mp4) | 26 Dec 2026 |
+| 095 | [Daant ka doctor](Share%20Market%20Shorts/095-daant-ka-doctor.mp4) | 26 Dec 2026 |
 
 ## General Shorts
 
