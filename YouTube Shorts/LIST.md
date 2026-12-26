@@ -171,3 +171,4 @@ Videos are numbered in the order they were added. A number never changes.
 | 083 | [Bargad ki doosri jad](General%20Shorts/083-bargad-ki-doosri-jad.mp4) | 26 Dec 2026 |
 | 084 | [Nani haathi ki yaad](General%20Shorts/084-nani-haathi-ki-yaad.mp4) | 26 Dec 2026 |
 | 085 | [Teen dil waala](General%20Shorts/085-teen-dil-waala.mp4) | 26 Dec 2026 |
+| 086 | [Mehmaan baaz](General%20Shorts/086-mehmaan-baaz.mp4) | 26 Dec 2026 |
