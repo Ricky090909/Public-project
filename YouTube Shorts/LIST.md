@@ -93,6 +93,7 @@ Videos are numbered in the order they were added. A number never changes.
 | 085 | [Eent eent ghar](Share%20Market%20Shorts/085-eent-eent-ghar.mp4) | 26 Dec 2026 |
 | 086 | [Galtiyon ki bahi](Share%20Market%20Shorts/086-galtiyon-ki-bahi.mp4) | 26 Dec 2026 |
 | 087 | [Bhookh mein khareedari](Share%20Market%20Shorts/087-bhookh-mein-khareedari.mp4) | 26 Dec 2026 |
+| 088 | [Goalkeeper jo hila nahin](Share%20Market%20Shorts/088-goalkeeper-jo-hila-nahin.mp4) | 26 Dec 2026 |
 
 ## General Shorts
 
