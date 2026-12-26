@@ -193,3 +193,4 @@ Videos are numbered in the order they were added. A number never changes.
 | 093 | [Paraanthe ka hisaab](General%20Shorts/093-paraanthe-ka-hisaab.mp4) | 26 Dec 2026 |
 | 094 | [Sone ka dibba](General%20Shorts/094-sone-ka-dibba.mp4) | 26 Dec 2026 |
 | 095 | [Chakhaakar samjhaao](General%20Shorts/095-chakhaakar-samjhaao.mp4) | 26 Dec 2026 |
+| 096 | [Ek chhed ke liye](General%20Shorts/096-ek-chhed-ke-liye.mp4) | 26 Dec 2026 |
