@@ -89,6 +89,7 @@ Videos are numbered in the order they were added. A number never changes.
 | 081 | [Khilaune waali company](Share%20Market%20Shorts/081-khilaune-waali-company.mp4) | 26 Dec 2026 |
 | 082 | [Khaali period](Share%20Market%20Shorts/082-khaali-period.mp4) | 26 Dec 2026 |
 | 083 | [Aloo ka sauda](Share%20Market%20Shorts/083-aloo-ka-sauda.mp4) | 26 Dec 2026 |
+| 084 | [Shanta ki sip](Share%20Market%20Shorts/084-shanta-ki-sip.mp4) | 26 Dec 2026 |
 
 ## General Shorts
 
