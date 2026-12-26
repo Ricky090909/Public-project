@@ -87,6 +87,7 @@ Videos are numbered in the order they were added. A number never changes.
 | 079 | [Haathi aur pul](Share%20Market%20Shorts/079-haathi-aur-pul.mp4) | 26 Dec 2026 |
 | 080 | [Pehli tankhwah](Share%20Market%20Shorts/080-pehli-tankhwah.mp4) | 26 Dec 2026 |
 | 081 | [Khilaune waali company](Share%20Market%20Shorts/081-khilaune-waali-company.mp4) | 26 Dec 2026 |
+| 082 | [Khaali period](Share%20Market%20Shorts/082-khaali-period.mp4) | 26 Dec 2026 |
 
 ## General Shorts
 
