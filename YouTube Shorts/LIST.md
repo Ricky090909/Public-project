@@ -77,6 +77,7 @@ Videos are numbered in the order they were added. A number never changes.
 | 069 | [Khaane ke sector](Share%20Market%20Shorts/069-khaane-ke-sector.mp4) | 26 Dec 2026 |
 | 070 | [Chhed waali balti](Share%20Market%20Shorts/070-chhed-waali-balti.mp4) | 26 Dec 2026 |
 | 071 | [Diwali ka ek ghanta](Share%20Market%20Shorts/071-diwali-ka-ek-ghanta.mp4) | 26 Dec 2026 |
+| 072 | [Dadi ke dastakhat](Share%20Market%20Shorts/072-dadi-ke-dastakhat.mp4) | 26 Dec 2026 |
 
 ## General Shorts
 
