@@ -184,3 +184,4 @@ Videos are numbered in the order they were added. A number never changes.
 | 089 | [Tana baad mein](General%20Shorts/089-tana-baad-mein.mp4) | 26 Dec 2026 |
 | 090 | [Das thaile](General%20Shorts/090-das-thaile.mp4) | 26 Dec 2026 |
 | 091 | [Tyre mein paani](General%20Shorts/091-tyre-mein-paani.mp4) | 26 Dec 2026 |
+| 092 | [Diwali do mahine pehle](General%20Shorts/092-diwali-do-mahine-pehle.mp4) | 26 Dec 2026 |
