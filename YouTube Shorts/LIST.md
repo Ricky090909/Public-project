@@ -163,3 +163,4 @@ Videos are numbered in the order they were added. A number never changes.
 | 079 | [Toota kya tha](General%20Shorts/079-toota-kya-tha.mp4) | 26 Dec 2026 |
 | 080 | [Jahaan din saal se lamba](General%20Shorts/080-jahaan-din-saal-se-lamba.mp4) | 26 Dec 2026 |
 | 081 | [Andhere mein haathi](General%20Shorts/081-andhere-mein-haathi.mp4) | 26 Dec 2026 |
+| 082 | [Chup baag](General%20Shorts/082-chup-baag.mp4) | 26 Dec 2026 |
