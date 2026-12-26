@@ -70,6 +70,7 @@ Videos are numbered in the order they were added. A number never changes.
 | 062 | [Charpai ka bharosa](Share%20Market%20Shorts/062-charpai-ka-bharosa.mp4) | 26 Dec 2026 |
 | 063 | [Tandoor mein chitthi](Share%20Market%20Shorts/063-tandoor-mein-chitthi.mp4) | 26 Dec 2026 |
 | 064 | [Barf ki seedhi](Share%20Market%20Shorts/064-barf-ki-seedhi.mp4) | 26 Dec 2026 |
+| 065 | [Teen bhai](Share%20Market%20Shorts/065-teen-bhai.mp4) | 26 Dec 2026 |
 
 ## General Shorts
 
