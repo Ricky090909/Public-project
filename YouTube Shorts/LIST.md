@@ -72,6 +72,7 @@ Videos are numbered in the order they were added. A number never changes.
 | 064 | [Barf ki seedhi](Share%20Market%20Shorts/064-barf-ki-seedhi.mp4) | 26 Dec 2026 |
 | 065 | [Teen bhai](Share%20Market%20Shorts/065-teen-bhai.mp4) | 26 Dec 2026 |
 | 066 | [Kabaad ka daam](Share%20Market%20Shorts/066-kabaad-ka-daam.mp4) | 26 Dec 2026 |
+| 067 | [Do bail](Share%20Market%20Shorts/067-do-bail.mp4) | 26 Dec 2026 |
 
 ## General Shorts
 
