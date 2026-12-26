@@ -80,6 +80,7 @@ Videos are numbered in the order they were added. A number never changes.
 | 072 | [Dadi ke dastakhat](Share%20Market%20Shorts/072-dadi-ke-dastakhat.mp4) | 26 Dec 2026 |
 | 073 | [Ghadi aur bazaar](Share%20Market%20Shorts/073-ghadi-aur-bazaar.mp4) | 26 Dec 2026 |
 | 074 | [Raat ka ullu](Share%20Market%20Shorts/074-raat-ka-ullu.mp4) | 26 Dec 2026 |
+| 075 | [Demat quiz](Share%20Market%20Shorts/075-demat-quiz.mp4) | 26 Dec 2026 |
 
 ## General Shorts
 
