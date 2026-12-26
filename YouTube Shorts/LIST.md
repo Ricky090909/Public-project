@@ -156,3 +156,4 @@ Videos are numbered in the order they were added. A number never changes.
 | 075 | [Dost ki peeth par](General%20Shorts/075-dost-ki-peeth-par.mp4) | 26 Dec 2026 |
 | 076 | [Phir kya hoga](General%20Shorts/076-phir-kya-hoga.mp4) | 26 Dec 2026 |
 | 077 | [Matka aur mahal](General%20Shorts/077-matka-aur-mahal.mp4) | 26 Dec 2026 |
+| 078 | [Dadaji ka pluto](General%20Shorts/078-dadaji-ka-pluto.mp4) | 26 Dec 2026 |
