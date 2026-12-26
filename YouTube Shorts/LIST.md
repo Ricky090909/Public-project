@@ -95,6 +95,7 @@ Videos are numbered in the order they were added. A number never changes.
 | 087 | [Bhookh mein khareedari](Share%20Market%20Shorts/087-bhookh-mein-khareedari.mp4) | 26 Dec 2026 |
 | 088 | [Goalkeeper jo hila nahin](Share%20Market%20Shorts/088-goalkeeper-jo-hila-nahin.mp4) | 26 Dec 2026 |
 | 089 | [Maali ka dhairya](Share%20Market%20Shorts/089-maali-ka-dhairya.mp4) | 26 Dec 2026 |
+| 090 | [Naai ki khabar](Share%20Market%20Shorts/090-naai-ki-khabar.mp4) | 26 Dec 2026 |
 
 ## General Shorts
 
